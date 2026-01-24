@@ -1,7 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 import { Briefcase, GraduationCap, Mail, Linkedin, Github, ExternalLink, Code2, Cpu, Smartphone, Globe } from 'lucide-react';
-import { education, experience, skills, projects, specialties } from './constants';
+import { education, experience, skills, projects, specialties, tabs } from './constants';
 
 const Portfolio = () => {
   const [activeTab, setActiveTab] = useState('about');
@@ -14,7 +14,7 @@ const Portfolio = () => {
         borderColor: '#2c5f6f'
       }}>
         <h1 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-3">Fatima Shahid</h1>
-        <p className="text-sm sm:text-base md:text-lg mb-6" style={{ color: '#6aabc0' }}>AI Engineer & Software Developer</p>
+        <p className="text-sm sm:text-base md:text-lg mb-6" style={{ color: '#90b9c7' }}>AI Engineer & Software Developer</p>
         
         <a 
           href="mailto:shahidfatima785@gmail.com"
@@ -29,6 +29,7 @@ const Portfolio = () => {
         >
           <Mail size={16} className="transition-colors duration-300" style={{ color: 'inherit' }} 
             onMouseEnter={(e) => e.currentTarget.style.color = '#2c5f6f'}
+            onMouseLeave={(e) => e.currentTarget.style.color = 'inherit'}
           />
           shahidfatima785@gmail.com
         </a>
@@ -154,61 +155,31 @@ const Portfolio = () => {
         {/* Main Content */}
         <div className="flex-1">
           {/* Navigation */}
-          <nav className="flex justify-center lg:justify-end gap-3 lg:gap-4 pt-8 p-4 lg:pt-8 lg:p-8">
-            <button
-              onClick={() => setActiveTab('about')}
-              className="px-4 lg:px-6 py-2 rounded-lg transition-all duration-300 text-sm lg:text-base cursor-pointer"
-              style={{
-                backgroundColor: activeTab === 'about' ? '#2c5f6f' : 'transparent',
-                color: activeTab === 'about' ? 'white' : 'rgb(156, 163, 175)',
-                border: activeTab === 'about' ? '2px solid #2c5f6f' : 'none',
-                fontWeight: activeTab === 'about' ? '600' : '400'
-              }}
-              onMouseEnter={(e) => {
-                if (activeTab !== 'about') e.currentTarget.style.color = 'white';
-              }}
-              onMouseLeave={(e) => {
-                if (activeTab !== 'about') e.currentTarget.style.color = 'rgb(156, 163, 175)';
-              }}
-            >
-              About
-            </button>
-            <button
-              onClick={() => setActiveTab('resume')}
-              className="px-4 lg:px-6 py-2 rounded-lg transition-all duration-300 text-sm lg:text-base cursor-pointer"
-              style={{
-                backgroundColor: activeTab === 'resume' ? '#2c5f6f' : 'transparent',
-                color: activeTab === 'resume' ? 'white' : 'rgb(156, 163, 175)',
-                border: activeTab === 'resume' ? '2px solid #2c5f6f' : 'none',
-                fontWeight: activeTab === 'resume' ? '600' : '400'
-              }}
-              onMouseEnter={(e) => {
-                if (activeTab !== 'resume') e.currentTarget.style.color = 'white';
-              }}
-              onMouseLeave={(e) => {
-                if (activeTab !== 'resume') e.currentTarget.style.color = 'rgb(156, 163, 175)';
-              }}
-            >
-              Resume
-            </button>
-            <button
-              onClick={() => setActiveTab('portfolio')}
-              className="px-4 lg:px-6 py-2 rounded-lg transition-all duration-300 text-sm lg:text-base cursor-pointer"
-              style={{
-                backgroundColor: activeTab === 'portfolio' ? '#2c5f6f' : 'transparent',
-                color: activeTab === 'portfolio' ? 'white' : 'rgb(156, 163, 175)',
-                border: activeTab === 'portfolio' ? '2px solid #2c5f6f' : 'none',
-                fontWeight: activeTab === 'portfolio' ? '600' : '400'
-              }}
-              onMouseEnter={(e) => {
-                if (activeTab !== 'portfolio') e.currentTarget.style.color = 'white';
-              }}
-              onMouseLeave={(e) => {
-                if (activeTab !== 'portfolio') e.currentTarget.style.color = 'rgb(156, 163, 175)';
-              }}
-            >
-              Portfolio
-            </button>
+          <nav className="pt-8 p-4 lg:pt-8 lg:p-8">
+            <ul className="flex justify-center lg:justify-end gap-3 lg:gap-4 list-none">
+              {tabs.map((tab) => (
+                <li key={tab.id}>
+                  <button
+                    onClick={() => setActiveTab(tab.id)}
+                    className="px-4 lg:px-6 py-2 rounded-lg transition-all duration-300 text-sm lg:text-base cursor-pointer"
+                    style={{
+                      backgroundColor: activeTab === tab.id ? '#2c5f6f' : 'transparent',
+                      color: activeTab === tab.id ? 'white' : 'rgb(156, 163, 175)',
+                      border: activeTab === tab.id ? '2px solid #2c5f6f' : 'none',
+                      fontWeight: activeTab === tab.id ? '600' : '400'
+                    }}
+                    onMouseEnter={(e) => {
+                      if (activeTab !== tab.id) e.currentTarget.style.color = 'white';
+                    }}
+                    onMouseLeave={(e) => {
+                      if (activeTab !== tab.id) e.currentTarget.style.color = 'rgb(156, 163, 175)';
+                    }}
+                  >
+                    {tab.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
           </nav>
 
           {/* Content Area */}
@@ -322,7 +293,7 @@ const Portfolio = () => {
             )}
 
             {/* Portfolio Tab */}
-            {activeTab === 'portfolio' && (
+            {activeTab === 'projects' && (
               <div>
                 <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4 inline-block pb-2" style={{ borderBottom: '2px solid #2c5f6f' }}>Portfolio</h2>
                 <p className="text-gray-400 mb-8 mt-6">
@@ -376,7 +347,7 @@ const Portfolio = () => {
 
                 <div className="flex justify-center">
                   <a
-                    href="https://github.com/Fatima-Shahid11"
+                    href="https://github.com/Fatima-Shahid11?tab=repositories"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-6 lg:px-8 py-3 rounded-lg font-semibold transition-all duration-300"

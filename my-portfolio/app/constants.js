@@ -17,6 +17,12 @@ export const education = [
   }
 ];
 
+export const tabs = [
+  { id: 'about', label: 'About' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'resume', label: 'Resume' },  
+];
+
 export const experience = [
   {
     title: "Software Engineer",
