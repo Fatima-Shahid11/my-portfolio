@@ -14,7 +14,7 @@ const Portfolio = () => {
         borderColor: '#2c5f6f'
       }}>
         <h1 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-3">Fatima Shahid</h1>
-        <p className="text-sm sm:text-base md:text-lg mb-6" style={{ color: '#90b9c7' }}>AI Engineer & Software Developer</p>
+        <p className="text-sm sm:text-base md:text-lg mb-6" style={{ color: '#acc5ce' }}>AI Engineer & Software Developer</p>
         
         <a 
           href="mailto:shahidfatima785@gmail.com"

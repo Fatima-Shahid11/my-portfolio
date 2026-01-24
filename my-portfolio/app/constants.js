@@ -64,18 +64,18 @@ export const projects = [
   },
   {
     name: "Mafia Run",
-    description: "Unity 3D endless runner game with mafia-themed gameplay and smooth animations.",
+    description: "Unity 3D hyper casual game developed and delivered during a 3-month fellowship, continuously improving game design, mechanics, and experience.",
     tech: "C#",
     link: "https://github.com/Fatima-Shahid11/mafia-run"
   },
   {
     name: "Womanista",
-    description: "Flutter-based mobile app designed for women with modern UI/UX.",
+    description: "Flutter-based mobile application designed to empower women by providing tools for safety, health, awareness, and accessibility.",
     tech: "Dart",
     link: "https://github.com/Fatima-Shahid11/womanista"
   },
   {
-    name: "NLP Experiments",
+    name: "NLP Sentiment Analysis",
     description: "Practice project exploring natural language processing techniques including text classification, sentiment analysis, and language models.",
     tech: "Python",
     link: "https://github.com/Fatima-Shahid11/NLP_Sentiment_Analysis"
