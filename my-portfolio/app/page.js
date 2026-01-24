@@ -8,79 +8,9 @@ const Portfolio = () => {
 
   return (
     <div className="min-h-screen text-gray-300" style={{ background: 'linear-gradient(135deg, #000000 0%, #0a0a0a 100%)' }}>
-      {/* Mobile/Tablet Header */}
-      <div className="lg:hidden border-b py-8 px-6 text-center" style={{ 
-        backgroundColor: '#0d0d0d',
-        borderColor: '#2c5f6f'
-      }}>
-        <h1 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-3">Fatima Shahid</h1>
-        <p className="text-sm sm:text-base md:text-lg mb-6" style={{ color: '#acc5ce' }}>AI Engineer & Software Developer</p>
-        
-        <a 
-          href="mailto:shahidfatima785@gmail.com"
-          className="inline-flex items-center gap-2 text-sm text-gray-400 mb-6 transition-all duration-300 px-4 py-2 rounded-full border group"
-          style={{ borderColor: 'rgba(44, 95, 111, 0.4)' }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.borderColor = '#2c5f6f';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.borderColor = 'rgba(44, 95, 111, 0.4)';
-          }}
-        >
-          <Mail size={16} className="transition-colors duration-300" style={{ color: 'inherit' }} 
-            onMouseEnter={(e) => e.currentTarget.style.color = '#2c5f6f'}
-            onMouseLeave={(e) => e.currentTarget.style.color = 'inherit'}
-          />
-          shahidfatima785@gmail.com
-        </a>
-
-        <div className="flex gap-4 justify-center">
-          <a 
-            href="https://www.linkedin.com/in/fatima-shahid-044430209/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 border group"
-            style={{ backgroundColor: '#1a1a1a', borderColor: 'rgba(44, 95, 111, 0.4)' }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = 'rgba(44, 95, 111, 0.2)';
-              e.currentTarget.style.borderColor = '#2c5f6f';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = '#1a1a1a';
-              e.currentTarget.style.borderColor = 'rgba(44, 95, 111, 0.4)';
-            }}
-          >
-            <Linkedin size={20} className="transition-colors duration-300" style={{ color: '#d1d5db' }}
-              onMouseEnter={(e) => e.currentTarget.style.color = '#2c5f6f'}
-              onMouseLeave={(e) => e.currentTarget.style.color = '#d1d5db'}
-            />
-          </a>
-          <a 
-            href="https://github.com/Fatima-Shahid11"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 border group"
-            style={{ backgroundColor: '#1a1a1a', borderColor: 'rgba(44, 95, 111, 0.4)' }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = 'rgba(44, 95, 111, 0.2)';
-              e.currentTarget.style.borderColor = '#2c5f6f';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = '#1a1a1a';
-              e.currentTarget.style.borderColor = 'rgba(44, 95, 111, 0.4)';
-            }}
-          >
-            <Github size={20} className="transition-colors duration-300" style={{ color: '#d1d5db' }}
-              onMouseEnter={(e) => e.currentTarget.style.color = '#2c5f6f'}
-              onMouseLeave={(e) => e.currentTarget.style.color = '#d1d5db'}
-            />
-          </a>
-        </div>
-      </div>
-
       <div className="flex flex-col lg:flex-row">
-        {/* Sidebar - Desktop Only */}
-        <div className="hidden lg:flex w-80 border-r p-8 pt-12 flex-col items-center transition-all duration-300 min-h-screen" 
+        {/* Sidebar - Responsive for all screens */}
+        <div className="w-full lg:w-80 border-b lg:border-b-0 lg:border-r p-6 sm:p-8 pt-8 lg:pt-12 flex flex-col items-center transition-all duration-300 lg:min-h-screen" 
           style={{ 
             backgroundColor: '#0d0d0d',
             borderColor: '#2c5f6f'
@@ -88,12 +18,12 @@ const Portfolio = () => {
           onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#141414'}
           onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#0d0d0d'}
         >
-          <h1 className="text-white text-3xl xl:text-4xl font-bold mb-3">Fatima Shahid</h1>
-          <p className="text-base xl:text-lg text-center mb-6" style={{ color: '#2c5f6f' }}>AI Engineer & Software Developer</p>
+          <h1 className="text-white text-2xl sm:text-3xl lg:text-3xl xl:text-4xl font-bold mb-3">Fatima Shahid</h1>
+          <p className="text-sm sm:text-base lg:text-base xl:text-lg text-center mb-6" style={{ color: '#96d2e4' }}>AI Engineer & Software Developer</p>
           
           <a 
             href="mailto:shahidfatima785@gmail.com"
-            className="flex items-center gap-2 text-sm text-gray-400 mb-8 transition-all duration-300 px-4 py-2 rounded-full border group"
+            className="inline-flex items-center gap-2 text-sm text-gray-400 mb-6 lg:mb-8 transition-all duration-300 px-4 py-2 rounded-full border group"
             style={{ borderColor: 'rgba(44, 95, 111, 0.4)' }}
             onMouseEnter={(e) => {
               e.currentTarget.style.borderColor = '#2c5f6f';
@@ -104,11 +34,13 @@ const Portfolio = () => {
           >
             <Mail size={16} className="transition-colors duration-300" style={{ color: 'inherit' }} 
               onMouseEnter={(e) => e.currentTarget.style.color = '#2c5f6f'}
+              onMouseLeave={(e) => e.currentTarget.style.color = 'inherit'}
             />
-            shahidfatima785@gmail.com
+            <span className="hidden sm:inline">shahidfatima785@gmail.com</span>
+            <span className="sm:hidden">Email</span>
           </a>
 
-          <div className="flex gap-4 mb-8">
+          <div className="flex gap-4 mb-6 lg:mb-8">
             <a 
               href="https://www.linkedin.com/in/fatima-shahid-044430209/"
               target="_blank"
@@ -188,7 +120,7 @@ const Portfolio = () => {
             {activeTab === 'about' && (
               <div>
                 <p className="text-gray-400 mb-8 lg:mb-12 leading-relaxed mt-6">
-                 I’m a Software Engineer with real experience building and integrating AI into applications. I build AI, web, and mobile applications, and I like creating solutions that are easy for people to use. I focus on writing solid tech and bringing a bit of creativity into every project I take on.
+                 I'm a Software Engineer with real experience building and integrating AI into applications. I build AI, web, and mobile applications, and I like creating solutions that are easy for people to use. I focus on writing solid tech and bringing a bit of creativity into every project I take on.
                 </p>
 
                 <h3 className="text-xl lg:text-2xl font-bold text-white mb-6 inline-block pb-2" style={{ borderBottom: '2px solid #2c5f6f' }}>What I'm Doing</h3>
