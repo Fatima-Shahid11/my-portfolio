@@ -187,7 +187,6 @@ const Portfolio = () => {
             {/* About Tab */}
             {activeTab === 'about' && (
               <div>
-                <h2 className="text-2xl lg:text-3xl font-bold text-white mb-6 inline-block pb-2" style={{ borderBottom: '2px solid #2c5f6f' }}>About Me</h2>
                 <p className="text-gray-400 mb-8 lg:mb-12 leading-relaxed mt-6">
                  I’m a Software Engineer with real experience building and integrating AI into applications. I build AI, web, and mobile applications, and I like creating solutions that are easy for people to use. I focus on writing solid tech and bringing a bit of creativity into every project I take on.
                 </p>
@@ -244,9 +243,7 @@ const Portfolio = () => {
 
             {/* Resume Tab */}
             {activeTab === 'resume' && (
-              <div>
-                <h2 className="text-2xl lg:text-3xl font-bold text-white mb-8 inline-block pb-2" style={{ borderBottom: '2px solid #2c5f6f' }}>Resume</h2>
-                
+              <div>                
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mt-8">
                   {/* Education */}
                   <div>
@@ -295,7 +292,6 @@ const Portfolio = () => {
             {/* Portfolio Tab */}
             {activeTab === 'projects' && (
               <div>
-                <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4 inline-block pb-2" style={{ borderBottom: '2px solid #2c5f6f' }}>Portfolio</h2>
                 <p className="text-gray-400 mb-8 mt-6">
                   Here are some of my featured projects from Github, showcasing my expertise across different technologies and domains.
                 </p>
