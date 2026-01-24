@@ -74,6 +74,18 @@ export const projects = [
     tech: "Dart",
     link: "https://github.com/Fatima-Shahid11/womanista"
   },
+  {
+    name: "NLP Experiments",
+    description: "Practice project exploring natural language processing techniques including text classification, sentiment analysis, and language models.",
+    tech: "Python",
+    link: "https://github.com/Fatima-Shahid11/NLP_Sentiment_Analysis"
+  },
+  {
+    name: "Potato Leaf Health Detection",
+    description: "Practice project using CNN and TensorFlow to classify potato leaf conditions from images, supporting early detection for crop management.",
+    tech: "Python",
+    link: "https://github.com/Fatima-Shahid11/farm_vegetables_health_detection"
+  }
 ];
 
 export const specialties = [
